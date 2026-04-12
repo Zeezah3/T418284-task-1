@@ -103,14 +103,6 @@ Article "Sônia Guajajara" (Page ID 4908665) was created at November 13, 2015.
 * DOM manipulation using vanilla JavaScript
 * Debugging embedded scripts inside HTML files
 
----
-
-##  Author
-
-Azeezat Oladunni
-Outreachy Applicant
-
----
 
 ##  Notes
 
