@@ -112,6 +112,6 @@ Outreachy Applicant
 
 ---
 
-## 📎 Notes
+##  Notes
 
 This task demonstrates front-end debugging skills, especially handling timezone inconsistencies in JavaScript date parsing and ensuring consistent output across different environments.
